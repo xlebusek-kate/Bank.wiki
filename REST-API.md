@@ -1,0 +1,1 @@
+[openapi.yaml](https://github.com/xlebusek-kate/Bank/blob/master/docs/api-docs.yaml)
